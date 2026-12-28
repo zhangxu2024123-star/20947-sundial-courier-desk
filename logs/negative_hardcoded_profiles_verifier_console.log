@@ -1,0 +1,12 @@
+[verifier] label=negative_hardcoded_profiles workspace=C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\variants\negative_hardcoded_profiles\workspace
+[verifier] node v22.22.1 at C:\Program Files\nodejs\node.EXE
+[verifier] contract exit=1 tests=12 pass=7 fail=5 (1.21s)
+           contract FAIL: adapter: macOS profile resolves Application Support, Archive, LF, Command and Finder
+           contract FAIL: adapter: Linux profile resolves XDG defaults and overrides, LF, Ctrl and case-sensitive paths
+           contract FAIL: adapter: target list covers all three desktops and bad/missing configuration fails loudly
+           contract FAIL: desk: three target desks coexist, expose their public platform, and do not share state
+           contract FAIL: desk: route export follows each target profile (line ending, separator, archive root, filename)
+[verifier] ui exit=1 total=9 pass=7 fail=2 png=11 (7.55s)
+           ui FAIL: ui: macOS profile shows Command/Finder facts; Ctrl+Enter does nothing and Cmd+Enter dispatches then exports LF :: Error: macOS archive root must use the injected HOME |     at assert (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\verifier\tests\ui.chromium.test.cjs:80:25) |     at C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\verifier\tes
+           ui FAIL: ui: Linux profile exposes the XDG archive path and exports LF from the UI button :: Error: Linux archive root must use the injected HOME |     at assert (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\verifier\tests\ui.chromium.test.cjs:80:25) |     at C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\verifier\tes
+[verifier] VERDICT FAIL | report C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\verifier\reports\negative_hardcoded_profiles\verifier_report.json

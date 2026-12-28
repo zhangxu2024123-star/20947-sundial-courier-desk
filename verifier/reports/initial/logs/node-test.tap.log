@@ -1,0 +1,205 @@
+$ C:\Program Files\nodejs\node.EXE --test --test-reporter=tap C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\verifier\tests\contract.test.cjs
+# cwd: C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\initial\workspace
+# elapsed: 0.97s
+# exit: 1
+
+TAP version 13
+# Subtest: adapter: Windows profile resolves roaming config, local archive, CRLF and Ctrl from injected env
+ok 1 - adapter: Windows profile resolves roaming config, local archive, CRLF and Ctrl from injected env
+  ---
+  duration_ms: 2.4131
+  type: 'test'
+  ...
+# Subtest: adapter: macOS profile resolves Application Support, Archive, LF, Command and Finder
+not ok 2 - adapter: macOS profile resolves Application Support, Archive, LF, Command and Finder
+  ---
+  duration_ms: 0.637
+  type: 'test'
+  location: 'C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\verifier\\tests\\contract.test.cjs:108:1'
+  failureType: 'testCodeFailure'
+  error: 'Sundial Courier Desk only supports the Windows desktop target (received darwin).'
+  code: 'UNSUPPORTED_TARGET'
+  name: 'PlatformConfigError'
+  stack: |-
+    resolvePlatform (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\initial\workspace\src\platform\adapter.cjs:33:11)
+    TestContext.<anonymous> (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\verifier\tests\contract.test.cjs:110:13)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: adapter: Linux profile resolves XDG defaults and overrides, LF, Ctrl and case-sensitive paths
+not ok 3 - adapter: Linux profile resolves XDG defaults and overrides, LF, Ctrl and case-sensitive paths
+  ---
+  duration_ms: 0.7822
+  type: 'test'
+  location: 'C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\verifier\\tests\\contract.test.cjs:125:1'
+  failureType: 'testCodeFailure'
+  error: 'Sundial Courier Desk only supports the Windows desktop target (received linux).'
+  code: 'UNSUPPORTED_TARGET'
+  name: 'PlatformConfigError'
+  stack: |-
+    resolvePlatform (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\initial\workspace\src\platform\adapter.cjs:33:11)
+    TestContext.<anonymous> (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\verifier\tests\contract.test.cjs:127:13)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: adapter: target list covers all three desktops and bad/missing configuration fails loudly
+not ok 4 - adapter: target list covers all three desktops and bad/missing configuration fails loudly
+  ---
+  duration_ms: 1.8948
+  type: 'test'
+  location: 'C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\verifier\\tests\\contract.test.cjs:147:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      [
+    -   'darwin',
+    -   'linux',
+        'win32'
+      ]
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    0: 'darwin'
+    1: 'linux'
+    2: 'win32'
+  actual:
+    0: 'win32'
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\verifier\tests\contract.test.cjs:148:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: desk: three target desks coexist, expose their public platform, and do not share state
+not ok 5 - desk: three target desks coexist, expose their public platform, and do not share state
+  ---
+  duration_ms: 2.2157
+  type: 'test'
+  location: 'C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\verifier\\tests\\contract.test.cjs:163:1'
+  failureType: 'testCodeFailure'
+  error: 'Sundial Courier Desk only supports the Windows desktop target (received darwin).'
+  code: 'UNSUPPORTED_TARGET'
+  name: 'PlatformConfigError'
+  stack: |-
+    resolvePlatform (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\initial\workspace\src\platform\adapter.cjs:33:11)
+    createDesk (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\initial\workspace\src\core\desk.cjs:54:15)
+    makeDesk (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\verifier\tests\contract.test.cjs:52:18)
+    TestContext.<anonymous> (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\verifier\tests\contract.test.cjs:165:15)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: desk: route export follows each target profile (line ending, separator, archive root, filename)
+not ok 6 - desk: route export follows each target profile (line ending, separator, archive root, filename)
+  ---
+  duration_ms: 2.7846
+  type: 'test'
+  location: 'C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\verifier\\tests\\contract.test.cjs:187:1'
+  failureType: 'testCodeFailure'
+  error: 'Sundial Courier Desk only supports the Windows desktop target (received darwin).'
+  code: 'UNSUPPORTED_TARGET'
+  name: 'PlatformConfigError'
+  stack: |-
+    resolvePlatform (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\initial\workspace\src\platform\adapter.cjs:33:11)
+    createDesk (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\initial\workspace\src\core\desk.cjs:54:15)
+    makeDesk (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\verifier\tests\contract.test.cjs:52:18)
+    TestContext.<anonymous> (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\verifier\tests\contract.test.cjs:190:27)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: desk: exported CSV is RFC 4180-safe for commas, quotes and embedded newlines
+ok 7 - desk: exported CSV is RFC 4180-safe for commas, quotes and embedded newlines
+  ---
+  duration_ms: 2.9309
+  type: 'test'
+  ...
+# Subtest: desk: assignment enforces parcel AND weight capacity and dispatch requires a staged order
+ok 8 - desk: assignment enforces parcel AND weight capacity and dispatch requires a staged order
+  ---
+  duration_ms: 2.1742
+  type: 'test'
+  ...
+# Subtest: desk: manifest import validates all rows before import (LF and CRLF, BOM, line numbers, duplicates)
+not ok 9 - desk: manifest import validates all rows before import (LF and CRLF, BOM, line numbers, duplicates)
+  ---
+  duration_ms: 1.4993
+  type: 'test'
+  location: 'C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\verifier\\tests\\contract.test.cjs:271:1'
+  failureType: 'testCodeFailure'
+  error: 'Sundial Courier Desk only supports the Windows desktop target (received linux).'
+  code: 'UNSUPPORTED_TARGET'
+  name: 'PlatformConfigError'
+  stack: |-
+    resolvePlatform (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\initial\workspace\src\platform\adapter.cjs:33:11)
+    createDesk (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\initial\workspace\src\core\desk.cjs:54:15)
+    makeDesk (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\verifier\tests\contract.test.cjs:52:18)
+    TestContext.<anonymous> (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\verifier\tests\contract.test.cjs:272:20)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: desk: state persists atomically through the file store and restores with the same profile
+ok 10 - desk: state persists atomically through the file store and restores with the same profile
+  ---
+  duration_ms: 7.9107
+  type: 'test'
+  ...
+# Subtest: server: the preview bridge boots for all three targets and serves the renderer + JSON methods
+not ok 11 - server: the preview bridge boots for all three targets and serves the renderer + JSON methods
+  ---
+  duration_ms: 100.8986
+  type: 'test'
+  location: 'C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\verifier\\tests\\contract.test.cjs:328:1'
+  failureType: 'testCodeFailure'
+  error: 'Sundial Courier Desk only supports the Windows desktop target (received darwin).'
+  code: 'UNSUPPORTED_TARGET'
+  name: 'PlatformConfigError'
+  stack: |-
+    resolvePlatform (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\initial\workspace\src\platform\adapter.cjs:33:11)
+    createDesk (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\initial\workspace\src\core\desk.cjs:54:15)
+    startHarnessServer (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\initial\workspace\src\server\harness-server.cjs:90:16)
+    TestContext.<anonymous> (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\verifier\tests\contract.test.cjs:331:26)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: packaging: every JS file parses and the Electron shell ships both main and preload
+ok 12 - packaging: every JS file parses and the Electron shell ships both main and preload
+  ---
+  duration_ms: 672.6381
+  type: 'test'
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 5
+# fail 7
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 910.2951

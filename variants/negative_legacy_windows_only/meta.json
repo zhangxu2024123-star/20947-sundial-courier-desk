@@ -1,0 +1,29 @@
+{
+  "name": "negative_legacy_windows_only",
+  "kind": "negative-legacy",
+  "expected": "FAIL",
+  "actual": "FAIL",
+  "description": "Solution core plus the old win32-only adapter: macOS/Linux regress to UNSUPPORTED_TARGET.",
+  "contract": {
+    "pass": 5,
+    "fail": 7,
+    "failedNames": [
+      "adapter: macOS profile resolves Application Support, Archive, LF, Command and Finder",
+      "adapter: Linux profile resolves XDG defaults and overrides, LF, Ctrl and case-sensitive paths",
+      "adapter: target list covers all three desktops and bad/missing configuration fails loudly",
+      "desk: three target desks coexist, expose their public platform, and do not share state",
+      "desk: route export follows each target profile (line ending, separator, archive root, filename)",
+      "desk: manifest import validates all rows before import (LF and CRLF, BOM, line numbers, duplicates)",
+      "server: the preview bridge boots for all three targets and serves the renderer + JSON methods"
+    ]
+  },
+  "ui": {
+    "pass": 7,
+    "fail": 2,
+    "failedNames": [
+      "ui: macOS profile shows Command/Finder facts; Ctrl+Enter does nothing and Cmd+Enter dispatches then exports LF",
+      "ui: Linux profile exposes the XDG archive path and exports LF from the UI button"
+    ],
+    "renders": 11
+  }
+}

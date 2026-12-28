@@ -1,0 +1,24 @@
+{
+  "name": "negative_incomplete_renderer",
+  "kind": "negative-incomplete",
+  "expected": "FAIL",
+  "actual": "FAIL",
+  "description": "Platform adapter fixed, renderer left desktop-only (1180px min body, no coarse pointers, Ctrl-only shortcut).",
+  "contract": {
+    "pass": 12,
+    "fail": 0,
+    "failedNames": []
+  },
+  "ui": {
+    "pass": 4,
+    "fail": 5,
+    "failedNames": [
+      "ui: 900px window reflows to a single column without horizontal scrolling",
+      "ui: 390px touch context stacks, has 44px targets, stages/dispatches SD-1406 and exports a real CRLF file",
+      "ui: 820px coarse-pointer window keeps 44px targets and no overflow",
+      "ui: macOS profile shows Command/Finder facts; Ctrl+Enter does nothing and Cmd+Enter dispatches then exports LF",
+      "ui: 390px with a desktop UA still reflows, and prefers-reduced-motion removes transitions"
+    ],
+    "renders": 6
+  }
+}

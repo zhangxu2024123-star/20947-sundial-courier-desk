@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Sundial Courier Desk - offline dispatch board for the Sundial Courier Co-op.">
+  <title>Sundial Courier Desk</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to dispatch board</a>
+  <div class="app-frame">
+    <header class="app-bar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <div class="brand-copy">
+          <h1>Sundial <span class="brand-soft">Courier Desk</span></h1>
+          <p>Sundial Courier Co-op · dispatch board</p>
+        </div>
+      </div>
+      <div class="bar-meta">
+        <span class="chip platform-chip" id="platform-chip" title="Desktop platform profile in use">
+          <span class="chip-dot" aria-hidden="true"></span>
+          <span id="platform-name">Loading…</span>
+        </span>
+        <span class="save-state" id="save-state" aria-live="polite"><span class="save-dot" aria-hidden="true"></span><span id="save-label">Opening desk…</span></span>
+      </div>
+    </header>
+    <div id="notice-region" class="notice-region"></div>
+    <main id="app" class="board-content" aria-label="Dispatch board" tabindex="-1">
+      <p class="loading-card">Opening the dispatch desk…</p>
+    </main>
+    <noscript>
+      <p class="loading-card">Sundial Courier Desk needs JavaScript to show the dispatch board.</p>
+    </noscript>
+  </div>
+</body>
+</html>

@@ -1,0 +1,253 @@
+{
+  "schema": "sundial-verifier-matrix/1",
+  "generatedAt": "2026-12-28T10:39:27.739062+00:00",
+  "elapsedSeconds": 49.81,
+  "allExpectationsMet": true,
+  "candidates": [
+    {
+      "name": "reference",
+      "kind": "reference",
+      "description": "Complete reference solution (three-platform adapter, responsive/coarse-capable renderer, Electron shell).",
+      "expected": "PASS",
+      "verdict": "PASS",
+      "expectationMet": true,
+      "workspace": "solution/workspace",
+      "report": "verifier/reports/reference/verifier_report.json",
+      "rendersDir": "renders",
+      "elapsedSeconds": 9.41,
+      "verifierExitCode": 0,
+      "contract": {
+        "tests": 12,
+        "pass": 12,
+        "fail": 0,
+        "exitCode": 0,
+        "failedNames": []
+      },
+      "ui": {
+        "total": 9,
+        "pass": 9,
+        "fail": 0,
+        "exitCode": 0,
+        "failedNames": [],
+        "renders": 14,
+        "fatal": null
+      },
+      "logs": {
+        "console": "logs/reference_verifier_console.log",
+        "nodeTest": "logs/reference_node-test.tap.log",
+        "uiChromium": "logs/reference_ui-chromium.log"
+      }
+    },
+    {
+      "name": "initial",
+      "kind": "starting-workspace",
+      "description": "Original Windows-only workspace: baseline works on Windows, cross-platform adaptation absent.",
+      "expected": "FAIL",
+      "verdict": "FAIL",
+      "expectationMet": true,
+      "workspace": "initial/workspace",
+      "report": "verifier/reports/initial/verifier_report.json",
+      "rendersDir": "verifier/reports/initial/renders",
+      "elapsedSeconds": 6.06,
+      "verifierExitCode": 1,
+      "contract": {
+        "tests": 12,
+        "pass": 5,
+        "fail": 7,
+        "exitCode": 1,
+        "failedNames": [
+          "adapter: macOS profile resolves Application Support, Archive, LF, Command and Finder",
+          "adapter: Linux profile resolves XDG defaults and overrides, LF, Ctrl and case-sensitive paths",
+          "adapter: target list covers all three desktops and bad/missing configuration fails loudly",
+          "desk: three target desks coexist, expose their public platform, and do not share state",
+          "desk: route export follows each target profile (line ending, separator, archive root, filename)",
+          "desk: manifest import validates all rows before import (LF and CRLF, BOM, line numbers, duplicates)",
+          "server: the preview bridge boots for all three targets and serves the renderer + JSON methods"
+        ]
+      },
+      "ui": {
+        "total": 9,
+        "pass": 3,
+        "fail": 6,
+        "exitCode": 1,
+        "failedNames": [
+          "ui: 900px window reflows to a single column without horizontal scrolling",
+          "ui: 390px touch context stacks, has 44px targets, stages/dispatches SD-1406 and exports a real CRLF file",
+          "ui: 820px coarse-pointer window keeps 44px targets and no overflow",
+          "ui: macOS profile shows Command/Finder facts; Ctrl+Enter does nothing and Cmd+Enter dispatches then exports LF",
+          "ui: Linux profile exposes the XDG archive path and exports LF from the UI button",
+          "ui: 390px with a desktop UA still reflows, and prefers-reduced-motion removes transitions"
+        ],
+        "renders": 4,
+        "fatal": null
+      },
+      "logs": {
+        "console": "logs/initial_verifier_console.log",
+        "nodeTest": "logs/initial_node-test.tap.log",
+        "uiChromium": "logs/initial_ui-chromium.log"
+      }
+    },
+    {
+      "name": "alternative_table_driven",
+      "kind": "correct-alternative",
+      "description": "Different correct implementation: table-driven adapter, char-loop CSV encoder, alternative modifier branching, different breakpoint.",
+      "expected": "PASS",
+      "verdict": "PASS",
+      "expectationMet": true,
+      "workspace": "variants/alternative_table_driven/workspace",
+      "report": "verifier/reports/alternative_table_driven/verifier_report.json",
+      "rendersDir": "verifier/reports/alternative_table_driven/renders",
+      "elapsedSeconds": 9.29,
+      "verifierExitCode": 0,
+      "contract": {
+        "tests": 12,
+        "pass": 12,
+        "fail": 0,
+        "exitCode": 0,
+        "failedNames": []
+      },
+      "ui": {
+        "total": 9,
+        "pass": 9,
+        "fail": 0,
+        "exitCode": 0,
+        "failedNames": [],
+        "renders": 14,
+        "fatal": null
+      },
+      "logs": {
+        "console": "logs/alternative_table_driven_verifier_console.log",
+        "nodeTest": "logs/alternative_table_driven_node-test.tap.log",
+        "uiChromium": "logs/alternative_table_driven_ui-chromium.log"
+      }
+    },
+    {
+      "name": "negative_legacy_windows_only",
+      "kind": "negative-legacy",
+      "description": "Solution core plus the old win32-only adapter: macOS/Linux regress to UNSUPPORTED_TARGET.",
+      "expected": "FAIL",
+      "verdict": "FAIL",
+      "expectationMet": true,
+      "workspace": "variants/negative_legacy_windows_only/workspace",
+      "report": "verifier/reports/negative_legacy_windows_only/verifier_report.json",
+      "rendersDir": "verifier/reports/negative_legacy_windows_only/renders",
+      "elapsedSeconds": 7.81,
+      "verifierExitCode": 1,
+      "contract": {
+        "tests": 12,
+        "pass": 5,
+        "fail": 7,
+        "exitCode": 1,
+        "failedNames": [
+          "adapter: macOS profile resolves Application Support, Archive, LF, Command and Finder",
+          "adapter: Linux profile resolves XDG defaults and overrides, LF, Ctrl and case-sensitive paths",
+          "adapter: target list covers all three desktops and bad/missing configuration fails loudly",
+          "desk: three target desks coexist, expose their public platform, and do not share state",
+          "desk: route export follows each target profile (line ending, separator, archive root, filename)",
+          "desk: manifest import validates all rows before import (LF and CRLF, BOM, line numbers, duplicates)",
+          "server: the preview bridge boots for all three targets and serves the renderer + JSON methods"
+        ]
+      },
+      "ui": {
+        "total": 9,
+        "pass": 7,
+        "fail": 2,
+        "exitCode": 1,
+        "failedNames": [
+          "ui: macOS profile shows Command/Finder facts; Ctrl+Enter does nothing and Cmd+Enter dispatches then exports LF",
+          "ui: Linux profile exposes the XDG archive path and exports LF from the UI button"
+        ],
+        "renders": 11,
+        "fatal": null
+      },
+      "logs": {
+        "console": "logs/negative_legacy_windows_only_verifier_console.log",
+        "nodeTest": "logs/negative_legacy_windows_only_node-test.tap.log",
+        "uiChromium": "logs/negative_legacy_windows_only_ui-chromium.log"
+      }
+    },
+    {
+      "name": "negative_incomplete_renderer",
+      "kind": "negative-incomplete",
+      "description": "Platform adapter fixed, renderer left desktop-only (1180px min body, no coarse pointers, Ctrl-only shortcut).",
+      "expected": "FAIL",
+      "verdict": "FAIL",
+      "expectationMet": true,
+      "workspace": "variants/negative_incomplete_renderer/workspace",
+      "report": "verifier/reports/negative_incomplete_renderer/verifier_report.json",
+      "rendersDir": "verifier/reports/negative_incomplete_renderer/renders",
+      "elapsedSeconds": 8.06,
+      "verifierExitCode": 1,
+      "contract": {
+        "tests": 12,
+        "pass": 12,
+        "fail": 0,
+        "exitCode": 0,
+        "failedNames": []
+      },
+      "ui": {
+        "total": 9,
+        "pass": 4,
+        "fail": 5,
+        "exitCode": 1,
+        "failedNames": [
+          "ui: 900px window reflows to a single column without horizontal scrolling",
+          "ui: 390px touch context stacks, has 44px targets, stages/dispatches SD-1406 and exports a real CRLF file",
+          "ui: 820px coarse-pointer window keeps 44px targets and no overflow",
+          "ui: macOS profile shows Command/Finder facts; Ctrl+Enter does nothing and Cmd+Enter dispatches then exports LF",
+          "ui: 390px with a desktop UA still reflows, and prefers-reduced-motion removes transitions"
+        ],
+        "renders": 6,
+        "fatal": null
+      },
+      "logs": {
+        "console": "logs/negative_incomplete_renderer_verifier_console.log",
+        "nodeTest": "logs/negative_incomplete_renderer_node-test.tap.log",
+        "uiChromium": "logs/negative_incomplete_renderer_ui-chromium.log"
+      }
+    },
+    {
+      "name": "negative_hardcoded_profiles",
+      "kind": "negative-hardcoded",
+      "description": "macOS/Linux profiles exist but use hard-coded demo paths and ignore injected HOME/XDG variables.",
+      "expected": "FAIL",
+      "verdict": "FAIL",
+      "expectationMet": true,
+      "workspace": "variants/negative_hardcoded_profiles/workspace",
+      "report": "verifier/reports/negative_hardcoded_profiles/verifier_report.json",
+      "rendersDir": "verifier/reports/negative_hardcoded_profiles/renders",
+      "elapsedSeconds": 8.95,
+      "verifierExitCode": 1,
+      "contract": {
+        "tests": 12,
+        "pass": 7,
+        "fail": 5,
+        "exitCode": 1,
+        "failedNames": [
+          "adapter: macOS profile resolves Application Support, Archive, LF, Command and Finder",
+          "adapter: Linux profile resolves XDG defaults and overrides, LF, Ctrl and case-sensitive paths",
+          "adapter: target list covers all three desktops and bad/missing configuration fails loudly",
+          "desk: three target desks coexist, expose their public platform, and do not share state",
+          "desk: route export follows each target profile (line ending, separator, archive root, filename)"
+        ]
+      },
+      "ui": {
+        "total": 9,
+        "pass": 7,
+        "fail": 2,
+        "exitCode": 1,
+        "failedNames": [
+          "ui: macOS profile shows Command/Finder facts; Ctrl+Enter does nothing and Cmd+Enter dispatches then exports LF",
+          "ui: Linux profile exposes the XDG archive path and exports LF from the UI button"
+        ],
+        "renders": 11,
+        "fatal": null
+      },
+      "logs": {
+        "console": "logs/negative_hardcoded_profiles_verifier_console.log",
+        "nodeTest": "logs/negative_hardcoded_profiles_node-test.tap.log",
+        "uiChromium": "logs/negative_hardcoded_profiles_ui-chromium.log"
+      }
+    }
+  ]
+}

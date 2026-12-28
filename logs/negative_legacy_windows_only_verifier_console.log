@@ -1,0 +1,14 @@
+[verifier] label=negative_legacy_windows_only workspace=C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\variants\negative_legacy_windows_only\workspace
+[verifier] node v22.22.1 at C:\Program Files\nodejs\node.EXE
+[verifier] contract exit=1 tests=12 pass=5 fail=7 (0.96s)
+           contract FAIL: adapter: macOS profile resolves Application Support, Archive, LF, Command and Finder
+           contract FAIL: adapter: Linux profile resolves XDG defaults and overrides, LF, Ctrl and case-sensitive paths
+           contract FAIL: adapter: target list covers all three desktops and bad/missing configuration fails loudly
+           contract FAIL: desk: three target desks coexist, expose their public platform, and do not share state
+           contract FAIL: desk: route export follows each target profile (line ending, separator, archive root, filename)
+           contract FAIL: desk: manifest import validates all rows before import (LF and CRLF, BOM, line numbers, duplicates)
+           contract FAIL: server: the preview bridge boots for all three targets and serves the renderer + JSON methods
+[verifier] ui exit=1 total=9 pass=7 fail=2 png=11 (6.64s)
+           ui FAIL: ui: macOS profile shows Command/Finder facts; Ctrl+Enter does nothing and Cmd+Enter dispatches then exports LF :: PlatformConfigError: Sundial Courier Desk only supports the Windows desktop target (received darwin). |     at resolvePlatform (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\variants\negative_legacy_windows_only\workspace\src\platform\adapter.cjs:33:11) |     at 
+           ui FAIL: ui: Linux profile exposes the XDG archive path and exports LF from the UI button :: PlatformConfigError: Sundial Courier Desk only supports the Windows desktop target (received linux). |     at resolvePlatform (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\variants\negative_legacy_windows_only\workspace\src\platform\adapter.cjs:33:11) |     at c
+[verifier] VERDICT FAIL | report C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\verifier\reports\negative_legacy_windows_only\verifier_report.json

@@ -1,0 +1,95 @@
+{
+  "workspace": "C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\variants\\negative_incomplete_renderer\\workspace",
+  "generatedAt": "2026-12-28T10:39:18.675Z",
+  "node": "v22.22.1",
+  "renders": [
+    {
+      "file": "01_wide_win32_1440.png",
+      "bytes": 298828,
+      "width": 1440,
+      "height": 940
+    },
+    {
+      "file": "08_desktop_macos_1280.png",
+      "bytes": 282441,
+      "width": 1280,
+      "height": 860
+    },
+    {
+      "file": "10_desktop_linux_1280.png",
+      "bytes": 186975,
+      "width": 1360,
+      "height": 860
+    },
+    {
+      "file": "11_manifest_errors_1280.png",
+      "bytes": 187309,
+      "width": 1280,
+      "height": 860
+    },
+    {
+      "file": "12_manifest_imported_1280.png",
+      "bytes": 173731,
+      "width": 1280,
+      "height": 860
+    },
+    {
+      "file": "14_wide_iphone_ua_1440.png",
+      "bytes": 301142,
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "checks": [
+    {
+      "name": "ui: Windows 1440px is a two-column board with Windows profile facts and no overflow",
+      "ok": true,
+      "detail": "01_wide_win32_1440.png 1440x940 298828B; scrollWidth=1440/1440"
+    },
+    {
+      "name": "ui: 900px window reflows to a single column without horizontal scrolling",
+      "ok": false,
+      "error": "Error: 900px window: horizontal overflow 1180px > viewport 900px |     at assert (C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\verifier\\tests\\ui.chromium.test.cjs:80:25) |     at assertNoOverflow (C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\verifier\\tests\\ui.chromium.test.cjs:200:3) |     at C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\verifier\\tests\\ui.chromium.test.cjs:244:11 |     at runNextTicks (node:internal/process/task_queues:64:5) |     at process.processImmediate (node:internal/timers:452:9)"
+    },
+    {
+      "name": "ui: 390px touch context stacks, has 44px targets, stages/dispatches SD-1406 and exports a real CRLF file",
+      "ok": false,
+      "error": "Error: 390px layout must be a single column |     at assert (C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\verifier\\tests\\ui.chromium.test.cjs:80:25) |     at C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\verifier\\tests\\ui.chromium.test.cjs:261:11 |     at runNextTicks (node:internal/process/task_queues:64:5) |     at process.processImmediate (node:internal/timers:452:9) |     at process.callbackTrampoline (node:internal/async_hooks:130:17)"
+    },
+    {
+      "name": "ui: 820px coarse-pointer window keeps 44px targets and no overflow",
+      "ok": false,
+      "error": "Error: 820px touch desktop: horizontal overflow 1180px > viewport 820px |     at assert (C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\verifier\\tests\\ui.chromium.test.cjs:80:25) |     at assertNoOverflow (C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\verifier\\tests\\ui.chromium.test.cjs:200:3) |     at C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\verifier\\tests\\ui.chromium.test.cjs:322:11 |     at runNextTicks (node:internal/process/task_queues:64:5) |     at process.processImmediate (node:internal/timers:452:9)"
+    },
+    {
+      "name": "ui: macOS profile shows Command/Finder facts; Ctrl+Enter does nothing and Cmd+Enter dispatches then exports LF",
+      "ok": false,
+      "error": "Error: Ctrl+Enter must not dispatch on macOS (state on-the-road) |     at assert (C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\verifier\\tests\\ui.chromium.test.cjs:80:25) |     at C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\verifier\\tests\\ui.chromium.test.cjs:352:11 |     at async withPage (C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\verifier\\tests\\ui.chromium.test.cjs:145:12) |     at async withServer (C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\verifier\\tests\\ui.chromium.test.cjs:129:12) |     at async check (C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\verifier\\tests\\ui.chromium.test.cjs:98:20)"
+    },
+    {
+      "name": "ui: Linux profile exposes the XDG archive path and exports LF from the UI button",
+      "ok": true,
+      "detail": "10_desktop_linux_1280.png 1360x860 186975B; export=338B LF"
+    },
+    {
+      "name": "ui: manifest dialog traps focus, reports invalid rows by line, then imports SD-1413",
+      "ok": true,
+      "detail": "11_manifest_errors_1280.png 1280x860 187309B; 12_manifest_imported_1280.png 1280x860 173731B; total=13"
+    },
+    {
+      "name": "ui: 390px with a desktop UA still reflows, and prefers-reduced-motion removes transitions",
+      "ok": false,
+      "error": "Error: 390px desktop pointer: horizontal overflow 1180px > viewport 390px |     at assert (C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\verifier\\tests\\ui.chromium.test.cjs:80:25) |     at assertNoOverflow (C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\verifier\\tests\\ui.chromium.test.cjs:200:3) |     at C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\verifier\\tests\\ui.chromium.test.cjs:453:11 |     at runNextTicks (node:internal/process/task_queues:64:5) |     at process.processImmediate (node:internal/timers:452:9)"
+    },
+    {
+      "name": "ui: 1440px with an iPhone UA keeps the two-column desktop layout (capability, not UA)",
+      "ok": true,
+      "detail": "14_wide_iphone_ua_1440.png 1440x900 301142B; innerWidth=1440"
+    }
+  ],
+  "totals": {
+    "total": 9,
+    "pass": 4,
+    "fail": 5
+  }
+}

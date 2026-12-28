@@ -1,0 +1,182 @@
+$ C:\Program Files\nodejs\node.EXE --test --test-reporter=tap C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\verifier\tests\contract.test.cjs
+# cwd: C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\variants\negative_hardcoded_profiles\workspace
+# elapsed: 1.21s
+# exit: 1
+
+TAP version 13
+# Subtest: adapter: Windows profile resolves roaming config, local archive, CRLF and Ctrl from injected env
+ok 1 - adapter: Windows profile resolves roaming config, local archive, CRLF and Ctrl from injected env
+  ---
+  duration_ms: 4.1906
+  type: 'test'
+  ...
+# Subtest: adapter: macOS profile resolves Application Support, Archive, LF, Command and Finder
+not ok 2 - adapter: macOS profile resolves Application Support, Archive, LF, Command and Finder
+  ---
+  duration_ms: 2.4763
+  type: 'test'
+  location: 'C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\verifier\\tests\\contract.test.cjs:108:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + '/Users/demo/Library/Application Support/SundialDesk'
+    - 'C:\\Users\\ZhangXu\\AppData\\Local\\Temp\\sundial-contract-4qAOjd\\2-darwin-home\\home-kvyxfs/Library/Application Support/SundialDesk'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'C:\\Users\\ZhangXu\\AppData\\Local\\Temp\\sundial-contract-4qAOjd\\2-darwin-home\\home-kvyxfs/Library/Application Support/SundialDesk'
+  actual: '/Users/demo/Library/Application Support/SundialDesk'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\verifier\tests\contract.test.cjs:113:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: adapter: Linux profile resolves XDG defaults and overrides, LF, Ctrl and case-sensitive paths
+not ok 3 - adapter: Linux profile resolves XDG defaults and overrides, LF, Ctrl and case-sensitive paths
+  ---
+  duration_ms: 1.9938
+  type: 'test'
+  location: 'C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\verifier\\tests\\contract.test.cjs:125:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + '/home/demo/.config/sundial-desk'
+    - 'C:\\Users\\ZhangXu\\AppData\\Local\\Temp\\sundial-contract-4qAOjd\\3-linux-home\\home-9g1lxg/.config/sundial-desk'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'C:\\Users\\ZhangXu\\AppData\\Local\\Temp\\sundial-contract-4qAOjd\\3-linux-home\\home-9g1lxg/.config/sundial-desk'
+  actual: '/home/demo/.config/sundial-desk'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\verifier\tests\contract.test.cjs:130:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: adapter: target list covers all three desktops and bad/missing configuration fails loudly
+not ok 4 - adapter: target list covers all three desktops and bad/missing configuration fails loudly
+  ---
+  duration_ms: 2.1978
+  type: 'test'
+  location: 'C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\verifier\\tests\\contract.test.cjs:147:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception: darwin without env'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  stack: |-
+    TestContext.<anonymous> (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\verifier\tests\contract.test.cjs:150:12)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: desk: three target desks coexist, expose their public platform, and do not share state
+not ok 5 - desk: three target desks coexist, expose their public platform, and do not share state
+  ---
+  duration_ms: 4.2721
+  type: 'test'
+  location: 'C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\verifier\\tests\\contract.test.cjs:163:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + '/Users/demo/Library/Application Support/SundialDesk/Archive'
+    - 'C:\\Users\\ZhangXu\\AppData\\Local\\Temp\\sundial-contract-4qAOjd\\5-darwin-home\\home-nae7sm/Library/Application Support/SundialDesk/Archive'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'C:\\Users\\ZhangXu\\AppData\\Local\\Temp\\sundial-contract-4qAOjd\\5-darwin-home\\home-nae7sm/Library/Application Support/SundialDesk/Archive'
+  actual: '/Users/demo/Library/Application Support/SundialDesk/Archive'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\verifier\tests\contract.test.cjs:178:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: desk: route export follows each target profile (line ending, separator, archive root, filename)
+not ok 6 - desk: route export follows each target profile (line ending, separator, archive root, filename)
+  ---
+  duration_ms: 3.0183
+  type: 'test'
+  location: 'C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\verifier\\tests\\contract.test.cjs:187:1'
+  failureType: 'testCodeFailure'
+  error: 'darwin: export path is rooted in the injected env'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\verifier\tests\contract.test.cjs:216:12)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: desk: exported CSV is RFC 4180-safe for commas, quotes and embedded newlines
+ok 7 - desk: exported CSV is RFC 4180-safe for commas, quotes and embedded newlines
+  ---
+  duration_ms: 2.9571
+  type: 'test'
+  ...
+# Subtest: desk: assignment enforces parcel AND weight capacity and dispatch requires a staged order
+ok 8 - desk: assignment enforces parcel AND weight capacity and dispatch requires a staged order
+  ---
+  duration_ms: 5.0337
+  type: 'test'
+  ...
+# Subtest: desk: manifest import validates all rows before import (LF and CRLF, BOM, line numbers, duplicates)
+ok 9 - desk: manifest import validates all rows before import (LF and CRLF, BOM, line numbers, duplicates)
+  ---
+  duration_ms: 2.8766
+  type: 'test'
+  ...
+# Subtest: desk: state persists atomically through the file store and restores with the same profile
+ok 10 - desk: state persists atomically through the file store and restores with the same profile
+  ---
+  duration_ms: 40.0177
+  type: 'test'
+  ...
+# Subtest: server: the preview bridge boots for all three targets and serves the renderer + JSON methods
+ok 11 - server: the preview bridge boots for all three targets and serves the renderer + JSON methods
+  ---
+  duration_ms: 167.9501
+  type: 'test'
+  ...
+# Subtest: packaging: every JS file parses and the Electron shell ships both main and preload
+ok 12 - packaging: every JS file parses and the Electron shell ships both main and preload
+  ---
+  duration_ms: 667.8263
+  type: 'test'
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 7
+# fail 5
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1132.4696

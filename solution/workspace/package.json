@@ -1,0 +1,21 @@
+{
+  "name": "sundial-courier-desk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sundial Courier Desk - an offline dispatch board for a fictional bicycle courier co-op.",
+  "license": "UNLICENSED",
+  "main": "electron/main.cjs",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "electron .",
+    "desktop": "electron electron/main.cjs",
+    "preview": "node src/server/harness-server.cjs",
+    "test": "node --test test/baseline.test.cjs",
+    "test:baseline": "node --test test/baseline.test.cjs"
+  },
+  "devDependencies": {
+    "electron": "^28.3.3"
+  }
+}

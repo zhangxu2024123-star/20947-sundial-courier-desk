@@ -1,0 +1,143 @@
+{
+  "workspace": "C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\variants\\alternative_table_driven\\workspace",
+  "generatedAt": "2026-12-28T10:39:02.738Z",
+  "node": "v22.22.1",
+  "renders": [
+    {
+      "file": "01_wide_win32_1440.png",
+      "bytes": 298977,
+      "width": 1440,
+      "height": 940
+    },
+    {
+      "file": "02_compact_900.png",
+      "bytes": 210018,
+      "width": 900,
+      "height": 800
+    },
+    {
+      "file": "03_mobile_390_initial.png",
+      "bytes": 407794,
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "04_mobile_390_order_open.png",
+      "bytes": 230829,
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "05_mobile_390_staged.png",
+      "bytes": 237641,
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "06_mobile_390_sheet.png",
+      "bytes": 213723,
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "07_touch_desktop_820.png",
+      "bytes": 383228,
+      "width": 1230,
+      "height": 1350
+    },
+    {
+      "file": "08_desktop_macos_1280.png",
+      "bytes": 282547,
+      "width": 1280,
+      "height": 860
+    },
+    {
+      "file": "09_desktop_macos_dispatched_1280.png",
+      "bytes": 283170,
+      "width": 1280,
+      "height": 860
+    },
+    {
+      "file": "10_desktop_linux_1280.png",
+      "bytes": 186636,
+      "width": 1360,
+      "height": 860
+    },
+    {
+      "file": "11_manifest_errors_1280.png",
+      "bytes": 187309,
+      "width": 1280,
+      "height": 860
+    },
+    {
+      "file": "12_manifest_imported_1280.png",
+      "bytes": 173731,
+      "width": 1280,
+      "height": 860
+    },
+    {
+      "file": "13_narrow_desktop_pointer_reduced.png",
+      "bytes": 148792,
+      "width": 390,
+      "height": 844
+    },
+    {
+      "file": "14_wide_iphone_ua_1440.png",
+      "bytes": 294217,
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "checks": [
+    {
+      "name": "ui: Windows 1440px is a two-column board with Windows profile facts and no overflow",
+      "ok": true,
+      "detail": "01_wide_win32_1440.png 1440x940 298977B; scrollWidth=1440/1440"
+    },
+    {
+      "name": "ui: 900px window reflows to a single column without horizontal scrolling",
+      "ok": true,
+      "detail": "02_compact_900.png 900x800 210018B; scrollWidth=900/900"
+    },
+    {
+      "name": "ui: 390px touch context stacks, has 44px targets, stages/dispatches SD-1406 and exports a real CRLF file",
+      "ok": true,
+      "detail": "03_mobile_390_initial.png 780x1688 407794B; 04_mobile_390_order_open.png 780x1688 230829B; 05_mobile_390_staged.png 780x1688 237641B; 06_mobile_390_sheet.png 780x1688 213723B; export bytes=444"
+    },
+    {
+      "name": "ui: 820px coarse-pointer window keeps 44px targets and no overflow",
+      "ok": true,
+      "detail": "07_touch_desktop_820.png 1230x1350 383228B; scrollWidth=820/820"
+    },
+    {
+      "name": "ui: macOS profile shows Command/Finder facts; Ctrl+Enter does nothing and Cmd+Enter dispatches then exports LF",
+      "ok": true,
+      "detail": "08_desktop_macos_1280.png 1280x860 282547B; 09_desktop_macos_dispatched_1280.png 1280x860 283170B; export=437B LF"
+    },
+    {
+      "name": "ui: Linux profile exposes the XDG archive path and exports LF from the UI button",
+      "ok": true,
+      "detail": "10_desktop_linux_1280.png 1360x860 186636B; export=338B LF"
+    },
+    {
+      "name": "ui: manifest dialog traps focus, reports invalid rows by line, then imports SD-1413",
+      "ok": true,
+      "detail": "11_manifest_errors_1280.png 1280x860 187309B; 12_manifest_imported_1280.png 1280x860 173731B; total=13"
+    },
+    {
+      "name": "ui: 390px with a desktop UA still reflows, and prefers-reduced-motion removes transitions",
+      "ok": true,
+      "detail": "13_narrow_desktop_pointer_reduced.png 390x844 148792B; ua=desktop; transitions=[\"0s\",\"0s\",\"0s\"]"
+    },
+    {
+      "name": "ui: 1440px with an iPhone UA keeps the two-column desktop layout (capability, not UA)",
+      "ok": true,
+      "detail": "14_wide_iphone_ua_1440.png 1440x900 294217B; innerWidth=1440"
+    }
+  ],
+  "totals": {
+    "total": 9,
+    "pass": 9,
+    "fail": 0
+  }
+}

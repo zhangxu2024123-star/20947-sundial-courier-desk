@@ -1,0 +1,17 @@
+$ C:\Program Files\nodejs\node.EXE C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\verifier\tests\ui.chromium.test.cjs
+# cwd: C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\solution\workspace
+# elapsed: 8.07s
+# exit: 0
+
+browser 151.0.7922.34 | C:\Users\ZhangXu\AppData\Local\ms-playwright\chromium-1234\chrome-win64\chrome.exe
+workspace C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\20947\solution\workspace
+ok - ui: Windows 1440px is a two-column board with Windows profile facts and no overflow
+ok - ui: 900px window reflows to a single column without horizontal scrolling
+ok - ui: 390px touch context stacks, has 44px targets, stages/dispatches SD-1406 and exports a real CRLF file
+ok - ui: 820px coarse-pointer window keeps 44px targets and no overflow
+ok - ui: macOS profile shows Command/Finder facts; Ctrl+Enter does nothing and Cmd+Enter dispatches then exports LF
+ok - ui: Linux profile exposes the XDG archive path and exports LF from the UI button
+ok - ui: manifest dialog traps focus, reports invalid rows by line, then imports SD-1413
+ok - ui: 390px with a desktop UA still reflows, and prefers-reduced-motion removes transitions
+ok - ui: 1440px with an iPhone UA keeps the two-column desktop layout (capability, not UA)
+UI_RESULT {"file":"C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\20947\\verifier\\reports\\reference\\ui-checks.json","total":9,"pass":9,"fail":0,"renders":14}

@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "coopName": "Sundial Courier Co-op",
+  "dispatchDate": "2026-03-14",
+  "couriers": [
+    { "id": "CO-01", "name": "Mira Sato", "vehicle": "Cargo trike", "capacity": { "parcels": 6, "kg": 38 } },
+    { "id": "CO-02", "name": "Dev Rao", "vehicle": "E-cargo", "capacity": { "parcels": 8, "kg": 55 } },
+    { "id": "CO-03", "name": "Nour Haddad", "vehicle": "Trailer bike", "capacity": { "parcels": 10, "kg": 80 } },
+    { "id": "CO-04", "name": "Teo Lindqvist", "vehicle": "Hand cart", "capacity": { "parcels": 3, "kg": 20 } }
+  ],
+  "orders": [
+    {
+      "id": "SD-1401", "zone": "Old Mill", "customer": "Quire Bindery",
+      "window": "08:30-10:00", "parcels": 2, "kg": 6.8,
+      "note": "Paper stock. Keep dry; use the lane entrance.",
+      "assignedCourierId": "CO-01", "dispatched": true, "dispatchOrder": 1
+    },
+    {
+      "id": "SD-1402", "zone": "North Quay", "customer": "Brine & Bloom Oyster Bar",
+      "window": "10:00-11:30", "parcels": 1, "kg": 4.2,
+      "note": "Chilled box (2-8 C). \"Kitchen door\" on the east side.",
+      "assignedCourierId": "CO-02", "dispatched": true, "dispatchOrder": 2
+    },
+    {
+      "id": "SD-1403", "zone": "Glasshouse", "customer": "Glasshouse Printworks",
+      "window": "09:00-10:30", "parcels": 3, "kg": 11.5,
+      "note": "Ink drums upright. Freight lift is at the rear.",
+      "assignedCourierId": "CO-03", "dispatched": true, "dispatchOrder": 3
+    },
+    {
+      "id": "SD-1404", "zone": "Old Mill", "customer": "Mosslight Tea Room",
+      "window": "14:30-16:00", "parcels": 2, "kg": 7.4,
+      "note": "Ring bell twice; leave with kitchen, not the doorway.",
+      "assignedCourierId": "CO-01", "dispatched": false, "dispatchOrder": null
+    },
+    {
+      "id": "SD-1405", "zone": "Lantern Hill", "customer": "Cassette Arcade",
+      "window": "12:00-13:30", "parcels": 2, "kg": 8.6,
+      "note": "Cartons of sleeves. Ask for Jun at the counter.",
+      "assignedCourierId": "CO-04", "dispatched": false, "dispatchOrder": null
+    },
+    {
+      "id": "SD-1406", "zone": "North Quay", "customer": "Tern + Tide Charts",
+      "window": "10:00-11:30", "parcels": 3, "kg": 14.0,
+      "note": "Rolled charts, fragile corners. Do not crush or tip.",
+      "assignedCourierId": null, "dispatched": false, "dispatchOrder": null
+    },
+    {
+      "id": "SD-1407", "zone": "Old Mill", "customer": "Nettle & Nine Apothecary",
+      "window": "15:30-17:00", "parcels": 1, "kg": 3.1,
+      "note": "Dropper bottles upright. Signature from the herbalist required.",
+      "assignedCourierId": null, "dispatched": false, "dispatchOrder": null
+    },
+    {
+      "id": "SD-1408", "zone": "Lantern Hill", "customer": "Kestrel Radio Repair",
+      "window": "16:00-17:30", "parcels": 2, "kg": 9.8,
+      "note": "Two valve amps. Fragile; no stairs.",
+      "assignedCourierId": null, "dispatched": false, "dispatchOrder": null
+    },
+    {
+      "id": "SD-1409", "zone": "Glasshouse", "customer": "Glasshouse Printworks",
+      "window": "13:00-14:30", "parcels": 1, "kg": 5.5,
+      "note": "Front desk pickup only.",
+      "assignedCourierId": null, "dispatched": false, "dispatchOrder": null
+    },
+    {
+      "id": "SD-1410", "zone": "North Quay", "customer": "Marrow & Rye Grocers",
+      "window": "11:00-12:30", "parcels": 2, "kg": 12.6,
+      "note": "Refrigerated crates. Dock 2, ask for Sami.",
+      "assignedCourierId": null, "dispatched": false, "dispatchOrder": null
+    },
+    {
+      "id": "SD-1411", "zone": "Lantern Hill", "customer": "Bellwether Bookshop",
+      "window": "17:00-18:30", "parcels": 1, "kg": 2.4,
+      "note": "Books. Shelter from rain at the awning.",
+      "assignedCourierId": null, "dispatched": false, "dispatchOrder": null
+    },
+    {
+      "id": "SD-1412", "zone": "North Quay", "customer": "Sluicegate Canteen",
+      "window": "09:30-11:00", "parcels": 4, "kg": 19.5,
+      "note": "Four sacks of oats and a crate of oranges; label as one consignment.",
+      "assignedCourierId": null, "dispatched": false, "dispatchOrder": null
+    }
+  ]
+}

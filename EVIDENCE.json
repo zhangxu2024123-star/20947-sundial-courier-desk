@@ -1,0 +1,208 @@
+{
+  "schema": "sundial-20947-evidence/1",
+  "order": 20947,
+  "generatedAt": "2026-12-28T10:40:10.194743+00:00",
+  "verdict": {
+    "reference": "PASS",
+    "allExpectationsMet": true
+  },
+  "environment": {
+    "node": "v22.22.1",
+    "browser": "C:\\Users\\ZhangXu\\AppData\\Local\\ms-playwright\\chromium-1234\\chrome-win64\\chrome.exe",
+    "host": "Windows 10 19045 x64",
+    "python": "3.7.7",
+    "playwrightCore": "1.58.2",
+    "chromium": "151.0.7922.34"
+  },
+  "matrix": [
+    {
+      "name": "reference",
+      "kind": "reference",
+      "expected": "PASS",
+      "verdict": "PASS",
+      "contractPass": 12,
+      "contractFail": 0,
+      "uiPass": 9,
+      "uiFail": 0,
+      "png": 14,
+      "elapsedSeconds": 9.41
+    },
+    {
+      "name": "initial",
+      "kind": "starting-workspace",
+      "expected": "FAIL",
+      "verdict": "FAIL",
+      "contractPass": 5,
+      "contractFail": 7,
+      "uiPass": 3,
+      "uiFail": 6,
+      "png": 4,
+      "elapsedSeconds": 6.06
+    },
+    {
+      "name": "alternative_table_driven",
+      "kind": "correct-alternative",
+      "expected": "PASS",
+      "verdict": "PASS",
+      "contractPass": 12,
+      "contractFail": 0,
+      "uiPass": 9,
+      "uiFail": 0,
+      "png": 14,
+      "elapsedSeconds": 9.29
+    },
+    {
+      "name": "negative_legacy_windows_only",
+      "kind": "negative-legacy",
+      "expected": "FAIL",
+      "verdict": "FAIL",
+      "contractPass": 5,
+      "contractFail": 7,
+      "uiPass": 7,
+      "uiFail": 2,
+      "png": 11,
+      "elapsedSeconds": 7.81
+    },
+    {
+      "name": "negative_incomplete_renderer",
+      "kind": "negative-incomplete",
+      "expected": "FAIL",
+      "verdict": "FAIL",
+      "contractPass": 12,
+      "contractFail": 0,
+      "uiPass": 4,
+      "uiFail": 5,
+      "png": 6,
+      "elapsedSeconds": 8.06
+    },
+    {
+      "name": "negative_hardcoded_profiles",
+      "kind": "negative-hardcoded",
+      "expected": "FAIL",
+      "verdict": "FAIL",
+      "contractPass": 7,
+      "contractFail": 5,
+      "uiPass": 7,
+      "uiFail": 2,
+      "png": 11,
+      "elapsedSeconds": 8.95
+    }
+  ],
+  "matrixElapsedSeconds": 49.81,
+  "reference": {
+    "contract": {
+      "tests": 12,
+      "pass": 12,
+      "fail": 0,
+      "exitCode": 0
+    },
+    "ui": {
+      "total": 9,
+      "pass": 9,
+      "fail": 0,
+      "exitCode": 0
+    },
+    "verifierHashes": {
+      "verifier.py": "12422a58b5000506f347ed91f84ae77d89dceddd787f3467aa4b318df90e9824",
+      "tests/contract.test.cjs": "1f1f20d33820df89d0440bc11bf5082f138e8548e39742850ae918597e5f790f",
+      "tests/ui.chromium.test.cjs": "a9cdf6bd9eddcfd7a9ba8a9dff141005be760641f144fa2caa0af386c9d72fc0"
+    }
+  },
+  "renders": [
+    {
+      "file": "01_wide_win32_1440.png",
+      "bytes": 298968,
+      "sha256": "bd8db03339ad79dd0fd413574612c419e45b141d231df3d4fba96355430c0131"
+    },
+    {
+      "file": "02_compact_900.png",
+      "bytes": 210018,
+      "sha256": "8641289c5148764ebee6440ce274aa93c47c0995204fc6ade92c18c0e9481b51"
+    },
+    {
+      "file": "03_mobile_390_initial.png",
+      "bytes": 407794,
+      "sha256": "2293534877090f777bf59a7741f851bdc881e19bb95c8fb37e87bbfae719c78b"
+    },
+    {
+      "file": "04_mobile_390_order_open.png",
+      "bytes": 230829,
+      "sha256": "1673e1b507aba767e2995dd32935317f9ae4d50297dc2fdc60add97536ca686f"
+    },
+    {
+      "file": "05_mobile_390_staged.png",
+      "bytes": 237641,
+      "sha256": "fed6b19a21a6b56bdee401cc7aaa1979ad1460ed581789b37e508d929cfc26a5"
+    },
+    {
+      "file": "06_mobile_390_sheet.png",
+      "bytes": 213723,
+      "sha256": "aca31fab0a8656494a31b1c3da08004a86bdddafd22f17e3807f965c47ba2b32"
+    },
+    {
+      "file": "07_touch_desktop_820.png",
+      "bytes": 383228,
+      "sha256": "cbf3aaab45daf366d20fb45f6d5c30cf289b951fcef8b08cd4f51d37f8d5af3f"
+    },
+    {
+      "file": "08_desktop_macos_1280.png",
+      "bytes": 282424,
+      "sha256": "ee8ed7854cf4ba9a588de854b565beb91521fdf166df7bf344831c196d346a27"
+    },
+    {
+      "file": "09_desktop_macos_dispatched_1280.png",
+      "bytes": 283046,
+      "sha256": "5685ebec426fe62a8d30120a6800f16a06843869a6e65a71900250bc2aef0f11"
+    },
+    {
+      "file": "10_desktop_linux_1280.png",
+      "bytes": 186628,
+      "sha256": "d39f73ed1be83976ddff5e6ed38cd9d84ceea7f32f942c09d07acf49fbadd23f"
+    },
+    {
+      "file": "11_manifest_errors_1280.png",
+      "bytes": 187309,
+      "sha256": "b1f16a4ec4e7f09d065a72ff62b9003dc783f97dae9643824e60f595ccf8ece2"
+    },
+    {
+      "file": "12_manifest_imported_1280.png",
+      "bytes": 173731,
+      "sha256": "9140a4b1fa3db3badafd507e35050d47986f99b63c43e480017ce3359088208f"
+    },
+    {
+      "file": "13_narrow_desktop_pointer_reduced.png",
+      "bytes": 148792,
+      "sha256": "1e5241b122623b7305224c5db3e6574015ebf32e6f5abf8dcf3f3abf137b3695"
+    },
+    {
+      "file": "14_wide_iphone_ua_1440.png",
+      "bytes": 294217,
+      "sha256": "c8d57e3c67c0fde2d2fff0a961773c14f2fdfdb331b286076680ce0e2197c4e9"
+    }
+  ],
+  "logs": [
+    "alternative_table_driven_node-test.tap.log",
+    "alternative_table_driven_ui-chromium.log",
+    "alternative_table_driven_verifier_console.log",
+    "initial_node-test.tap.log",
+    "initial_ui-chromium.log",
+    "initial_verifier_console.log",
+    "matrix_console.txt",
+    "negative_hardcoded_profiles_node-test.tap.log",
+    "negative_hardcoded_profiles_ui-chromium.log",
+    "negative_hardcoded_profiles_verifier_console.log",
+    "negative_incomplete_renderer_node-test.tap.log",
+    "negative_incomplete_renderer_ui-chromium.log",
+    "negative_incomplete_renderer_verifier_console.log",
+    "negative_legacy_windows_only_node-test.tap.log",
+    "negative_legacy_windows_only_ui-chromium.log",
+    "negative_legacy_windows_only_verifier_console.log",
+    "reference_node-test.tap.log",
+    "reference_ui-chromium.log",
+    "reference_verifier_console.log"
+  ],
+  "limitations": [
+    "Electron shell was not launched: Electron.exe crashes on the authoring machine. Electron is covered by node --check plus static presence/security assertions only.",
+    "Chromium UI checks run against the Node HTTP preview bridge on the Windows host; darwin/linux profiles are simulated with injected HOME paths, not native macOS/Linux runs."
+  ]
+}

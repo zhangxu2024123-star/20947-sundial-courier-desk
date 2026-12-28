@@ -1,0 +1,18 @@
+{
+  "name": "alternative_table_driven",
+  "kind": "correct-alternative",
+  "expected": "PASS",
+  "actual": "PASS",
+  "description": "Different correct implementation: table-driven adapter, char-loop CSV encoder, alternative modifier branching, different breakpoint.",
+  "contract": {
+    "pass": 12,
+    "fail": 0,
+    "failedNames": []
+  },
+  "ui": {
+    "pass": 9,
+    "fail": 0,
+    "failedNames": [],
+    "renders": 14
+  }
+}
